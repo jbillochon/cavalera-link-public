@@ -33,19 +33,24 @@ Vos données de jeu sont lues et traitées sur votre PC. L'application contacte 
 | Quand vous utilisez les actualités, la recherche, les prix, les cartes ou les mises à jour | la demande elle-même, par exemple l'objet recherché | cavalera.news |
 | Si vous reliez Discord et utilisez Social | votre situation en jeu : lieu, vaisseau, santé ou contrat. Vous choisissez qui voit quoi dans **Partage** | cavalera.news |
 | Quand les actualités montrent une vidéo ou un stream | la demande de l'image d'aperçu | YouTube ou Twitch |
+| Si vous envoyez un signalement ou une question | votre texte, la version de l'application et, pour un signalement, le journal de l'application autour du moment, plus ce que vous cochez ou joignez : valeurs brutes du jeu, captures d'écran. Vous pouvez lire le contenu exact avant l'envoi | cavalera.news. L'équipe le lit dans un salon Discord privé |
+| Si vous laissez **Réponse par l'assistant IA** activé au moment de l'envoi | votre texte, l'extrait du journal, un résumé des données jointes et vos captures | Anthropic (Claude), qui rédige la réponse |
 | Si vous ajoutez votre propre clé d'IA | ce que vous demandez à l'assistant et les données de l'opération dont il a besoin, pseudos en jeu des membres compris | le fournisseur que vous avez choisi (OpenAI, Claude, Gemini ou Grok) |
 
 - Tant que vous ne changez rien, un groupe que vous rejoignez voit votre santé, votre lieu, votre vaisseau et votre contrat. Vos amis voient que vous êtes en ligne, votre système stellaire et votre vaisseau. Vos organisations voient que vous êtes en ligne et votre système stellaire.
 - L'état partagé par Social est effacé 15 minutes après votre dernier envoi.
 - Aucune adresse IP n'est enregistrée avec votre installation.
 - Les pseudos des autres joueurs que l'application lit dans `Game.log` restent sur votre PC.
+- Les signalements, conversations et captures sont effacés 30 jours après la fermeture du ticket, 180 jours après l'envoi au plus tard, ou dès que vous appuyez sur **Effacer**. Les copies sur Discord partent avec.
 - La lecture d'écran pour le minage est désactivée par défaut et se fait sur votre PC. Aucune image n'est enregistrée ni envoyée.
 
 ## Aucun coût caché
 
-L'application est gratuite. Les fonctions d'IA sont facultatives et ne marchent qu'avec votre propre clé.
+L'application est gratuite. L'assistant des opérations est facultatif et ne marche qu'avec votre propre clé d'IA. Les réponses à vos signalements et questions ne vous coûtent rien, et vous pouvez refuser l'IA avant l'envoi.
 
 ## Aide et retours
+
+Pour signaler un souci ou poser une question, utilisez le bouton en bas à gauche de l'application, ou Ctrl + Maj + F9 en jeu pour marquer l'instant. Vous lisez la réponse et continuez la conversation dans **Réglages, Aide et debug**. Une IA rédige les réponses ; vous pouvez demander un humain à tout moment.
 
 Si l'application n'affiche aucune donnée en direct, cliquez sur l'état de connexion en haut de l'application : il indique ce qui manque. Si le bouton **Copier le diagnostic** est présent, envoyez-nous ce texte avec une description de ce que vous avez vu.
 
