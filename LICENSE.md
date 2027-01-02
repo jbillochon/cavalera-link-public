@@ -10,4 +10,4 @@ Copyright © 2026-2027 Cavalera Link. All rights reserved.
 
 Star Citizen is a trademark of Cloud Imperium Rights LLC. Cavalera Link is an unofficial fan project, not affiliated with Cloud Imperium Games.
 
-Contact: link@cavalera.news
+Contact: https://cavalera.news/link
